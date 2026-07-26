@@ -1,0 +1,418 @@
+
+:root {
+	--ccpt-navy:        #0b2447;
+	--ccpt-navy-light:  #133a6e;
+	--ccpt-gold:         #f2b705;
+	--ccpt-gold-dark:    #d9a300;
+	--ccpt-text-dark:    #1c2733;
+	--ccpt-text-muted:   #5c6773;
+	--ccpt-bg-soft:      #f4f6f9;
+	--ccpt-white:        #ffffff;
+	--ccpt-border:       #e6e9ee;
+	--ccpt-radius:       12px;
+	--ccpt-shadow:       0 8px 24px rgba(11, 36, 71, 0.08);
+	--ccpt-shadow-hover: 0 14px 32px rgba(11, 36, 71, 0.14);
+}
+ 
+/* -----------------------------------------------------------------------
+   Section header (eyebrow label + title), matches "Why Choose Aberdeen"
+----------------------------------------------------------------------- */
+.ccpt-section-header {
+	text-align: center;
+	max-width: 640px;
+	margin: 0 auto 48px;
+}
+ 
+.ccpt-section-eyebrow {
+	display: inline-block;
+	color: var(--ccpt-gold-dark);
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	margin-bottom: 10px;
+}
+ 
+.ccpt-section-header h1,
+.ccpt-section-header h2 {
+	color: var(--ccpt-navy);
+	font-size: 32px;
+	font-weight: 800;
+	margin: 0 0 12px;
+}
+ 
+.ccpt-section-header p {
+	color: var(--ccpt-text-muted);
+	font-size: 15px;
+	line-height: 1.6;
+	margin: 0;
+}
+ 
+/* -----------------------------------------------------------------------
+   Course grid (archive-course.php)
+----------------------------------------------------------------------- */
+.ccpt-course-archive {
+	background: var(--ccpt-bg-soft);
+	padding: 56px 24px 80px;
+}
+ 
+.ccpt-course-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 28px;
+	max-width: 1180px;
+	margin: 0 auto;
+}
+ 
+@media (max-width: 992px) {
+	.ccpt-course-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+ 
+@media (max-width: 640px) {
+	.ccpt-course-grid {
+		grid-template-columns: 1fr;
+	}
+}
+ 
+/* -----------------------------------------------------------------------
+   Course card
+----------------------------------------------------------------------- */
+.ccpt-course-card {
+	position: relative;
+	background: var(--ccpt-white);
+	border-radius: var(--ccpt-radius);
+	box-shadow: var(--ccpt-shadow);
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+ 
+.ccpt-course-card:hover {
+	transform: translateY(-6px);
+	box-shadow: var(--ccpt-shadow-hover);
+}
+ 
+.ccpt-course-card-link {
+	display: block;
+	text-decoration: none;
+	color: inherit;
+}
+ 
+.ccpt-course-thumb {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	overflow: hidden;
+	background: var(--ccpt-navy);
+}
+ 
+.ccpt-course-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	transition: transform 0.4s ease;
+}
+ 
+.ccpt-course-card:hover .ccpt-course-thumb img {
+	transform: scale(1.06);
+}
+ 
+/* Gold "Featured" ribbon, top-left over the thumbnail */
+.ccpt-featured-badge {
+	position: absolute;
+	top: 14px;
+	left: 14px;
+	z-index: 2;
+	background: var(--ccpt-gold);
+	color: var(--ccpt-navy);
+	font-size: 11px;
+	font-weight: 800;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	padding: 5px 12px;
+	border-radius: 999px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+ 
+.ccpt-course-title {
+	font-size: 19px;
+	font-weight: 700;
+	color: var(--ccpt-navy);
+	margin: 18px 20px 8px;
+	line-height: 1.35;
+}
+ 
+.ccpt-course-excerpt {
+	color: var(--ccpt-text-muted);
+	font-size: 14px;
+	line-height: 1.6;
+	margin: 0 20px 14px;
+}
+ 
+.ccpt-course-excerpt p {
+	margin: 0;
+}
+ 
+/* Meta row: level / fee / categories, small pill-like tags */
+.ccpt-course-meta {
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 20px 18px;
+	padding: 0;
+}
+ 
+.ccpt-course-meta li {
+	font-size: 12.5px;
+	color: var(--ccpt-navy);
+	background: var(--ccpt-bg-soft);
+	border: 1px solid var(--ccpt-border);
+	border-radius: 999px;
+	padding: 5px 12px;
+}
+ 
+.ccpt-course-meta li strong {
+	color: var(--ccpt-text-muted);
+	font-weight: 600;
+	margin-right: 4px;
+}
+ 
+/* Gold "View Course" button, bottom of card */
+.ccpt-read-more {
+	display: inline-block;
+	margin: 0 20px 22px;
+	align-self: flex-start;
+	background: var(--ccpt-gold);
+	color: var(--ccpt-navy);
+	font-size: 13.5px;
+	font-weight: 700;
+	text-decoration: none;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	padding: 10px 20px;
+	border-radius: 8px;
+	transition: background 0.2s ease, transform 0.2s ease;
+}
+ 
+.ccpt-read-more:hover {
+	background: var(--ccpt-gold-dark);
+	transform: translateY(-2px);
+	color: var(--ccpt-navy);
+}
+ 
+/* Push the button to the bottom evenly across a row of cards */
+.ccpt-course-card {
+	justify-content: space-between;
+}
+ 
+/* -----------------------------------------------------------------------
+   Pagination
+----------------------------------------------------------------------- */
+.ccpt-pagination {
+	margin-top: 48px;
+	text-align: center;
+}
+ 
+.ccpt-pagination .page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 38px;
+	height: 38px;
+	margin: 0 4px;
+	padding: 0 10px;
+	border-radius: 8px;
+	background: var(--ccpt-white);
+	color: var(--ccpt-navy);
+	font-weight: 600;
+	font-size: 14px;
+	text-decoration: none;
+	border: 1px solid var(--ccpt-border);
+	transition: background 0.2s ease, color 0.2s ease;
+}
+ 
+.ccpt-pagination .page-numbers.current,
+.ccpt-pagination .page-numbers:hover {
+	background: var(--ccpt-navy);
+	color: var(--ccpt-white);
+	border-color: var(--ccpt-navy);
+}
+ 
+/* -----------------------------------------------------------------------
+   Single Course Detail page (single-course.php)
+----------------------------------------------------------------------- */
+.ccpt-single-course .entry-header {
+	background: var(--ccpt-navy);
+	padding: 64px 24px;
+	text-align: center;
+}
+ 
+.ccpt-single-course .entry-title {
+	color: var(--ccpt-white);
+	font-size: 34px;
+	font-weight: 800;
+	max-width: 760px;
+	margin: 0 auto;
+}
+ 
+.ccpt-single-course .course-thumbnail {
+	max-width: 960px;
+	margin: -40px auto 0;
+	padding: 0 24px;
+}
+ 
+.ccpt-single-course .course-thumbnail img {
+	width: 100%;
+	border-radius: var(--ccpt-radius);
+	box-shadow: var(--ccpt-shadow-hover);
+	display: block;
+}
+ 
+.ccpt-single-course .entry-content {
+	max-width: 760px;
+	margin: 40px auto 0;
+	padding: 0 24px;
+	color: var(--ccpt-text-dark);
+	font-size: 16px;
+	line-height: 1.75;
+}
+ 
+/* Course Information panel */
+.ccpt-course-details {
+	max-width: 760px;
+	margin: 40px auto;
+	padding: 32px 28px;
+	background: var(--ccpt-white);
+	border: 1px solid var(--ccpt-border);
+	border-left: 5px solid var(--ccpt-gold);
+	border-radius: var(--ccpt-radius);
+	box-shadow: var(--ccpt-shadow);
+}
+ 
+.ccpt-course-details h2 {
+	color: var(--ccpt-navy);
+	font-size: 20px;
+	font-weight: 800;
+	margin: 0 0 18px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+ 
+.ccpt-course-info-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 14px 24px;
+}
+ 
+@media (max-width: 560px) {
+	.ccpt-course-info-list {
+		grid-template-columns: 1fr;
+	}
+}
+ 
+.ccpt-course-info-list li {
+	font-size: 14.5px;
+	color: var(--ccpt-text-dark);
+	padding-bottom: 12px;
+	border-bottom: 1px dashed var(--ccpt-border);
+}
+ 
+.ccpt-course-info-list li strong {
+	display: block;
+	color: var(--ccpt-text-muted);
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	margin-bottom: 3px;
+}
+ 
+.ccpt-course-info-list li.ccpt-featured-badge {
+	grid-column: 1 / -1;
+	border-bottom: none;
+	padding: 10px 14px;
+	background: var(--ccpt-gold);
+	color: var(--ccpt-navy);
+	border-radius: 8px;
+	text-align: center;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	font-size: 13px;
+}
+ 
+/* Course categories on the single page */
+.ccpt-course-categories {
+	max-width: 760px;
+	margin: 0 auto 60px;
+	padding: 0 24px;
+}
+ 
+.ccpt-course-categories strong {
+	color: var(--ccpt-navy);
+	font-size: 14px;
+	margin-right: 10px;
+}
+ 
+.ccpt-category-list {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	list-style: none;
+	margin: 10px 0 0;
+	padding: 0;
+}
+ 
+.ccpt-category-list li a {
+	display: inline-block;
+	background: var(--ccpt-navy);
+	color: var(--ccpt-white);
+	font-size: 12.5px;
+	font-weight: 600;
+	text-decoration: none;
+	padding: 6px 14px;
+	border-radius: 999px;
+	transition: background 0.2s ease;
+}
+ 
+.ccpt-category-list li a:hover {
+	background: var(--ccpt-gold);
+	color: var(--ccpt-navy);
+}
+ 
+/* -----------------------------------------------------------------------
+   Course category term archive (taxonomy-course_category.php)
+----------------------------------------------------------------------- */
+.ccpt-course-category-archive .page-header {
+	background: var(--ccpt-navy);
+	color: var(--ccpt-white);
+	text-align: center;
+	padding: 56px 24px;
+}
+ 
+.ccpt-course-category-archive .page-title {
+	font-size: 30px;
+	font-weight: 800;
+	margin: 0 0 10px;
+}
+ 
+.ccpt-course-category-archive .term-description {
+	color: rgba(255, 255, 255, 0.8);
+	max-width: 600px;
+	margin: 0 auto;
+	font-size: 14.5px;
+	line-height: 1.6;
+}
+ 
+.ccpt-course-category-archive .ccpt-course-grid {
+	margin-top: 48px;
+}
+ 

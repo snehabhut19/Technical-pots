@@ -1,0 +1,229 @@
+/* ==========================================================================
+   Responsive Breakpoints & Layout Rules
+   Breakpoints: 1920px, 1600px, 1440px, 1200px, 992px, 768px, 576px, 425px, 375px, 320px
+   ========================================================================== */
+
+/* Ultra Wide Screens (1920px+) */
+@media (min-width: 1920px) {
+  .container {
+    max-width: 1320px;
+  }
+  .hero-slide-item {
+    height: 560px;
+  }
+}
+
+/* Standard Desktop (1440px - 1600px) */
+@media (max-width: 1600px) {
+  .container {
+    max-width: 1240px;
+  }
+}
+
+/* Laptops & Small Desktop (1200px - 1366px) */
+@media (max-width: 1366px) {
+  .hero-title {
+    font-size: 2.1rem;
+  }
+  .cta-container {
+    padding: 28px 32px;
+  }
+}
+
+/* Laptop (1024px - 1199px) */
+@media (max-width: 1199.98px) {
+  .hero-slide-item {
+    height: 480px;
+  }
+  .stat-card-img {
+    height: 170px;
+  }
+  .stat-title {
+    font-size: 1.35rem;
+  }
+  .choose-card-img {
+    height: 155px;
+  }
+  .cta-title {
+    font-size: 1.3rem;
+  }
+  .cta-img {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+/* Tablet Landscape (992px - 1023px) */
+@media (max-width: 991.98px) {
+  .top-header .nav-link {
+    padding: 10px 0 !important;
+  }
+  .top-header .nav-link::after {
+    display: none;
+  }
+  .navbar-collapse {
+    background-color: var(--primary-dark);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  }
+  .header-search-icon {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+  
+  .hero-slide-item {
+    height: 440px;
+    padding-bottom: 35px;
+  }
+  .hero-title {
+    font-size: 1.8rem;
+  }
+  .hero-subtitle {
+    font-size: 0.8rem;
+    margin-bottom: 18px;
+  }
+  
+  .careers-content {
+    padding-left: 0;
+    margin-top: 25px;
+  }
+  
+  .cta-container {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 35px 25px;
+    text-align: center;
+    align-items: center;
+  }
+  .cta-img-wrapper {
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    width: 100%;
+    max-width: 280px;
+    height: 180px;
+    margin: 0 auto 20px auto;
+  }
+  .cta-title-underline {
+    margin: 0 auto 14px auto;
+  }
+  
+  .footer-social-icons {
+    justify-content: flex-start;
+    margin-top: 25px;
+  }
+}
+
+/* Tablet Portrait (768px - 991px) */
+@media (max-width: 767.98px) {
+  .hero-slide-item {
+    height: 400px;
+  }
+  .hero-title {
+    font-size: 1.5rem;
+  }
+  .carousel-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+  .carousel-btn-prev { left: 10px; }
+  .carousel-btn-next { right: 10px; }
+
+  .video-thumbnail {
+    height: 280px;
+  }
+
+  .stat-card-img,
+  .choose-card-img,
+  .programme-card-img,
+  .life-card-img {
+    height: 180px;
+  }
+
+  .news-featured-card {
+    margin-bottom: 30px;
+  }
+
+  .section-title {
+    font-size: 1.45rem;
+  }
+}
+
+/* Mobile Large (576px - 767px) */
+@media (max-width: 575.98px) {
+  .top-header .navbar-brand img {
+    height: 40px;
+  }
+  .hero-slide-item {
+    height: 380px;
+    padding-bottom: 25px;
+  }
+  .hero-title {
+    font-size: 1.35rem;
+  }
+  .hero-subtitle {
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+  .btn-yellow {
+    padding: 0.5rem 1.3rem;
+    font-size: 0.85rem;
+  }
+  
+  .stat-number {
+    font-size: 1.5rem;
+  }
+  .stat-title {
+    font-size: 1.25rem;
+  }
+  
+  .video-thumbnail {
+    height: 220px;
+  }
+  .play-btn-overlay {
+    width: 56px;
+    height: 38px;
+  }
+  
+  .news-list-item {
+    flex-direction: flex;
+    gap: 12px;
+  }
+  .news-list-img {
+    width: 75px;
+    height: 60px;
+  }
+  .news-list-title {
+    font-size: 0.85rem;
+  }
+}
+
+/* Mobile Medium & Small (320px - 425px) */
+@media (max-width: 425px) {
+  .hero-slide-item {
+    height: 360px;
+  }
+  .hero-title {
+    font-size: 1.2rem;
+  }
+  .section-title {
+    font-size: 1.3rem;
+  }
+  .cta-title {
+    font-size: 1.15rem;
+  }
+  .cta-img {
+    width: 90px;
+    height: 90px;
+  }
+  .news-featured-body {
+    padding: 18px;
+  }
+  .footer-contact-link {
+    font-size: 0.82rem;
+  }
+}

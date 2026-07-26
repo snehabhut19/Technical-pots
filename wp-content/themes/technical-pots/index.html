@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="University of Aberdeen Mumbai Campus - 500+ years of academic excellence launching in India. Explore Undergraduate and Postgraduate programmes.">
+  <title>University of Aberdeen | Mumbai Campus</title>
+
+  <!-- Google Font: Lexend Deca -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. Top Header & Navigation
+       ========================================================================== -->
+  <header class="top-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <!-- University Logo -->
+        <a class="navbar-brand me-auto" href="index.html">
+          <img src="images/logo.svg" alt="University of Aberdeen Logo" width="220" height="48">
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Menu & Actions -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+          <ul class="navbar-nav align-items-lg-center me-lg-4 mb-3 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#programmes">Programmes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#admission">Admission</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact Us</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-3">
+            <a href="#admission" class="btn btn-yellow">Apply Now</a>
+            <div class="header-search-icon" id="searchTrigger" title="Search">
+              <i class="bi bi-search"></i>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Search Modal Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-box-container">
+      <span class="search-close-btn" id="searchClose">&times;</span>
+      <input type="text" class="search-input" id="searchInput" placeholder="Search programmes, admissions, campus...">
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         2. Hero Slider
+         ========================================================================== -->
+    <section class="hero-slider-section" id="home">
+      <div class="hero-carousel">
+        <!-- Slide Item 1 -->
+        <div class="hero-slide-item">
+          <img src="images/hero-1.jpg" alt="Mumbai Campus Skyline" class="hero-slide-bg" loading="eager">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">Join the University of Aberdeen in India</h1>
+            <p class="hero-subtitle">
+              The University of Aberdeen is launching its Mumbai campus in September 2026. Offers undergraduate and postgraduate programmes in Business, Computing, and Engineering.
+            </p>
+            <div class="slider-dots-container">
+              <span class="slider-dot active"></span>
+              <span class="slider-dot"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide Item 2 -->
+        <div class="hero-slide-item" style="display: none;">
+          <img src="images/hero-2.jpg" alt="500 Years of Academic Excellence" class="hero-slide-bg" loading="lazy">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">500+ Years of Academic Excellence</h1>
+            <p class="hero-subtitle">
+              Experience world-class Scottish higher education in India's commercial hub with international degree mobility and global career opportunities.
+            </p>
+            <div class="slider-dots-container">
+              <span class="slider-dot"></span>
+              <span class="slider-dot active"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <button class="carousel-btn carousel-btn-prev" aria-label="Previous Slide">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+        <button class="carousel-btn carousel-btn-next" aria-label="Next Slide">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. Statistics Cards
+         ========================================================================== -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-4">
+            <div class="stat-card">
+              <img src="images/stat-1.jpg" alt="Aberdeen Campus Architecture" class="stat-card-img" loading="lazy">
+              <div class="stat-card-body">
+                <span class="stat-number">#1</span>
+                <h3 class="stat-title">500+</h3>
+                <p class="stat-desc">years of history and academic excellence</p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-lg-4 col-md-4">
+            <div class="stat-card">
+              <img src="images/stat-2.jpg" alt="Guardian University Guide Top 15" class="stat-card-img" loading="lazy">
+              <div class="stat-card-body">
+                <span class="stat-number">#2</span>
+                <h3 class="stat-title">Top 15</h3>
+                <p class="stat-desc">UK University (Guardian University Guide 2024)</p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-lg-4 col-md-4">
+            <div class="stat-card">
+              <img src="images/stat-3.jpg" alt="Student Satisfaction NSS" class="stat-card-img" loading="lazy">
+              <div class="stat-card-body">
+                <span class="stat-number">#3</span>
+                <h3 class="stat-title">#2</h3>
+                <p class="stat-desc">in the UK for Student Satisfaction (NSS 2023)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. Why Choose Aberdeen
+         ========================================================================== -->
+    <section class="why-choose-section" id="about">
+      <div class="container">
+        <h2 class="section-title">WHY CHOOSE ABERDEEN</h2>
+        <div class="yellow-bar"></div>
+        <p class="text-center mb-5" style="max-width: 700px; margin: 0 auto; color: var(--text-muted);">
+          Discover world-class education with top-ranked programmes and international opportunities.
+        </p>
+
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="choose-card">
+              <img src="images/choose-1.jpg" alt="UK Degree in India" class="choose-card-img" loading="lazy">
+              <div class="choose-card-body">
+                <h3 class="choose-card-title">UK Degree in India</h3>
+                <p class="choose-card-desc">
+                  Earn an authentic UK degree from the University of Aberdeen right here in India without travelling abroad.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="choose-card">
+              <img src="images/choose-2.jpg" alt="World Class Faculty" class="choose-card-img" loading="lazy">
+              <div class="choose-card-body">
+                <h3 class="choose-card-title">World-Class Faculty</h3>
+                <p class="choose-card-desc">
+                  Learn directly from internationally acclaimed professors and industry leaders from Aberdeen.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="choose-card">
+              <img src="images/choose-3.jpg" alt="Global Network" class="choose-card-img" loading="lazy">
+              <div class="choose-card-body">
+                <h3 class="choose-card-title">Global Alumni Network</h3>
+                <p class="choose-card-desc">
+                  Connect with over 100,000 successful alumni across 150+ countries around the globe.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="choose-card">
+              <img src="images/choose-4.jpg" alt="Modern BKC Campus" class="choose-card-img" loading="lazy">
+              <div class="choose-card-body">
+                <h3 class="choose-card-title">Modern BKC Campus</h3>
+                <p class="choose-card-desc">
+                  Study in a state-of-the-art campus located in Mumbai's premier commercial hub.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="choose-card">
+              <img src="images/choose-5.jpg" alt="Career Excellence" class="choose-card-img" loading="lazy">
+              <div class="choose-card-body">
+                <h3 class="choose-card-title">Career Excellence</h3>
+                <p class="choose-card-desc">
+                  96% graduate employability rate with dedicated career mentorship and placement support.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="choose-card">
+              <img src="images/choose-6.jpg" alt="Scholarship Support" class="choose-card-img" loading="lazy">
+              <div class="choose-card-body">
+                <h3 class="choose-card-title">Scholarship Support</h3>
+                <p class="choose-card-desc">
+                  Generous merit-based scholarships available for outstanding undergraduate and postgraduate applicants.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. Discover Aberdeen Mumbai
+         ========================================================================== -->
+    <section class="discover-mumbai-section">
+      <div class="container">
+        <h2 class="section-title">Discover Aberdeen Mumbai</h2>
+        <div class="yellow-bar"></div>
+        <p class="discover-text">
+          The University of Aberdeen's new state-of-the-art campus in Mumbai brings 500+ years of Scottish educational excellence directly to India's financial capital. Experience world-class faculty, cutting-edge facilities, and global career opportunities.
+        </p>
+
+        <div class="video-container" id="discoverVideoBtn" title="Play Video">
+          <img src="images/video-thumb.jpg" alt="Discover Aberdeen Mumbai Video Thumbnail" class="video-thumbnail" loading="lazy">
+          <div class="play-btn-overlay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. Our Programmes
+         ========================================================================== -->
+    <section class="programmes-section" id="programmes">
+      <div class="container">
+        <h2 class="section-title light-text">Our Programmes</h2>
+        <div class="yellow-bar"></div>
+
+        <div class="row g-4 mt-2">
+          <!-- Undergraduate Card -->
+          <div class="col-lg-6 col-md-6">
+            <div class="programme-card">
+              <img src="images/prog-ug.jpg" alt="Undergraduate Programmes" class="programme-card-img" loading="lazy">
+              <div class="programme-card-body">
+                <h3 class="programme-card-title">Undergraduate Programmes</h3>
+                <p class="programme-card-desc">
+                  Explore our range of undergraduate degrees across business, computer science, and engineering.
+                </p>
+                <a href="#admission" class="programme-link">Read More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <!-- Postgraduate Card -->
+          <div class="col-lg-6 col-md-6">
+            <div class="programme-card">
+              <img src="images/prog-pg.jpg" alt="Postgraduate Programmes" class="programme-card-img" loading="lazy">
+              <div class="programme-card-body">
+                <h3 class="programme-card-title">Postgraduate Programmes</h3>
+                <p class="programme-card-desc">
+                  Advance your career with specialized master's programmes taught by world-class faculty.
+                </p>
+                <a href="#admission" class="programme-link">Read More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. Careers & Employability
+         ========================================================================== -->
+    <section class="careers-section">
+      <div class="container">
+        <h2 class="section-title">Careers & Employability</h2>
+        <div class="yellow-bar"></div>
+
+        <div class="row align-items-center mt-4">
+          <div class="col-lg-6">
+            <img src="images/careers.jpg" alt="Careers and Employability Students" class="careers-img" loading="lazy">
+          </div>
+          <div class="col-lg-6">
+            <div class="careers-content">
+              <p class="careers-text">
+                At the University of Aberdeen, we are committed to preparing our graduates for successful global careers. Our dedicated careers service provides personalized guidance, internship placements, and networking opportunities with leading multinational employers.
+              </p>
+              <p class="careers-text">
+                With a 96% graduate employability rate within six months of graduation, our Mumbai campus equips students with practical skills, industry projects, and international exposure.
+              </p>
+              <a href="#admission" class="btn btn-yellow mt-2">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         8. CTA Banner 1
+         ========================================================================== -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-container">
+          <div class="cta-img-wrapper">
+            <img src="images/cta-student.jpg" alt="Student Portrait" class="cta-img" loading="lazy">
+          </div>
+          <div class="cta-content">
+            <h3 class="cta-title">Ready to take the next step?</h3>
+            <p class="cta-desc">Apply for our upcoming intake and start your global journey with Aberdeen.</p>
+          </div>
+          <div class="cta-btn-wrapper">
+            <a href="#admission" class="btn btn-yellow">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         9. Student Life
+         ========================================================================== -->
+    <section class="student-life-section">
+      <div class="container">
+        <h2 class="section-title">STUDENT LIFE AT ABERDEEN</h2>
+        <div class="yellow-bar"></div>
+
+        <div class="row g-4 mt-2">
+          <!-- Card 1 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="life-card">
+              <img src="images/life-1.jpg" alt="Global Mobility Program" class="life-card-img" loading="lazy">
+              <div class="life-card-body">
+                <h3 class="life-card-title">Global Mobility Program</h3>
+                <p class="life-card-desc">
+                  Experience seamless exchange programs between our Scotland and Mumbai campuses.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="life-card">
+              <img src="images/life-2.jpg" alt="Global Scholars Program" class="life-card-img" loading="lazy">
+              <div class="life-card-body">
+                <h3 class="life-card-title">Global Scholars Program</h3>
+                <p class="life-card-desc">
+                  Engage in collaborative international research and innovation initiatives.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="life-card">
+              <img src="images/life-3.jpg" alt="Abroad Rotation Program" class="life-card-img" loading="lazy">
+              <div class="life-card-body">
+                <h3 class="life-card-title">Abroad Rotation Program</h3>
+                <p class="life-card-desc">
+                  Spend semester study periods abroad at key international partner institutions.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="life-card">
+              <img src="images/life-4.jpg" alt="Global Leaders Program" class="life-card-img" loading="lazy">
+              <div class="life-card-body">
+                <h3 class="life-card-title">Global Leaders Program</h3>
+                <p class="life-card-desc">
+                  Develop executive leadership skills through workshops and industry mentorship.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         10. Alumni Section
+         ========================================================================== -->
+    <section class="alumni-section">
+      <div class="container">
+        <h2 class="section-title">ALUMNI NETWORK</h2>
+        <div class="yellow-bar"></div>
+
+        <div class="row align-items-center mt-4">
+          <div class="col-lg-6">
+            <img src="images/alumni.jpg" alt="Aberdeen Alumni Network" class="alumni-img" loading="lazy">
+          </div>
+          <div class="col-lg-6">
+            <div class="ps-lg-3 mt-4 mt-lg-0">
+              <p class="alumni-text">
+                Join a prestigious global community of over 100,000 Aberdeen alumni spanning 150+ countries around the world. Our alumni hold leadership roles across industry, government, academia, and non-profits.
+              </p>
+              <p class="alumni-text">
+                As a student in Mumbai, you will gain direct access to this powerful alumni network for mentorship, industry insights, internship opportunities, and lifelong professional connections.
+              </p>
+              <a href="#about" class="btn btn-yellow mt-2">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         11. Latest News
+         ========================================================================== -->
+    <section class="latest-news-section">
+      <div class="container">
+        <h2 class="section-title">Latest News</h2>
+        <div class="yellow-bar"></div>
+
+        <div class="row g-4 mt-2">
+          <!-- Featured News (Left) -->
+          <div class="col-lg-6">
+            <div class="news-featured-card">
+              <img src="images/news-featured.jpg" alt="New Medical Science Program" class="news-featured-img" loading="lazy">
+              <div class="news-featured-body">
+                <h3 class="news-featured-title">New Medical Science Program</h3>
+                <p class="news-featured-desc">
+                  The University of Aberdeen announces a breakthrough medical science program in collaboration with leading healthcare institutes, bringing cutting-edge research and clinical practice to students in India.
+                </p>
+                <a href="#" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- News List (Right) -->
+          <div class="col-lg-6">
+            <div class="news-list-container">
+              <!-- Item 1 -->
+              <div class="news-list-item">
+                <img src="images/news-1.jpg" alt="Research Rankings" class="news-list-img" loading="lazy">
+                <div class="news-list-content">
+                  <h4 class="news-list-title">Aberdeen ranks high in international research excellence</h4>
+                  <span class="news-list-date">July 20, 2026</span>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="news-list-item">
+                <img src="images/news-2.jpg" alt="New Campus Facilities" class="news-list-img" loading="lazy">
+                <div class="news-list-content">
+                  <h4 class="news-list-title">New state-of-the-art campus facilities opening soon in Mumbai BKC</h4>
+                  <span class="news-list-date">July 15, 2026</span>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="news-list-item">
+                <img src="images/news-3.jpg" alt="Scholarships" class="news-list-img" loading="lazy">
+                <div class="news-list-content">
+                  <h4 class="news-list-title">International student scholarships announced for 2026 intake</h4>
+                  <span class="news-list-date">July 10, 2026</span>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="news-list-item">
+                <img src="images/news-4.jpg" alt="Education Summit" class="news-list-img" loading="lazy">
+                <div class="news-list-content">
+                  <h4 class="news-list-title">University hosts inaugural global education summit in Mumbai</h4>
+                  <span class="news-list-date">July 05, 2026</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         12. Final CTA Banner
+         ========================================================================== -->
+    <section class="cta-banner-section" id="admission">
+      <div class="container">
+        <div class="cta-container">
+          <div class="cta-img-wrapper">
+            <img src="images/cta-student.jpg" alt="Student Portrait" class="cta-img" loading="lazy">
+          </div>
+          <div class="cta-content">
+            <h3 class="cta-title">Ready to Step in?</h3>
+            <p class="cta-desc">Take the first step towards an extraordinary future with the University of Aberdeen.</p>
+          </div>
+          <div class="cta-btn-wrapper">
+            <a href="#contact" class="btn btn-yellow">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       13. Footer
+       ========================================================================== -->
+  <footer class="main-footer" id="contact">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Logo & Contact Info -->
+        <div class="col-lg-6 col-md-7 mb-4 mb-md-0">
+          <img src="images/logo.svg" alt="University of Aberdeen Logo" class="footer-logo">
+          <p class="footer-address">
+            Mumbai Campus, Bandra Kurla Complex,<br>
+            Mumbai, Maharashtra 400051<br>
+            Phone: +91 22 1234 5678 | Email: mumbai@abdn.ac.uk
+          </p>
+          <a href="https://www.abdn.ac.uk" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+            www.abdn.ac.uk/mumbai
+          </a>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="col-lg-6 col-md-5">
+          <div class="footer-social-icons">
+            <a href="#" class="social-icon" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom">
+        <p class="copyright-text">&copy; 2026 University of Aberdeen. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

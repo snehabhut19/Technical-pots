@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="grad_life_1_jpg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2a40" />
+      <stop offset="100%" stop-color="#061624" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#grad_life_1_jpg)"/>
+
+  <!-- Decorative Pattern Elements -->
+  <circle cx="700" cy="80" r="180" fill="#f4c430" opacity="0.08" />
+  <circle cx="100" cy="420" r="140" fill="#f4c430" opacity="0.05" />
+  <path d="M -50 300 Q 200 150 400 350 T 850 200" fill="none" stroke="#f4c430" stroke-width="2" opacity="0.15" />
+  <path d="M -50 350 Q 250 200 450 400 T 850 250" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.1" />
+
+  <!-- Center Graphic Icon if provided -->
+  <g transform="translate(400, 210) scale(1.5)" filter="url(#shadow)"><g transform="translate(-30, -30)"><path d="M0,60 L0,20 Q30,-10 60,20 L60,60 L45,60 L45,25 Q30,10 15,25 L15,60 Z" fill="#f4c430"/></g></g>
+
+  <!-- Text Overlay -->
+  <g text-anchor="middle" font-family="'Lexend Deca', sans-serif">
+    <text x="400" y="340" font-size="28" font-weight="700" fill="#ffffff" letter-spacing="1.5">GLOBAL MOBILITY PROGRAM</text>
+    <text x="400" y="375" font-size="16" font-weight="400" fill="#f4c430" letter-spacing="1">Study in Scotland & India</text>
+  </g>
+  
+  <!-- Subtle Border Overlay -->
+  <rect width="100%" height="100%" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.08"/>
+</svg>
